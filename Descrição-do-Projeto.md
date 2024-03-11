@@ -1,7 +1,7 @@
 ***
 # Participantes do Grupo
 
-Renan Silva Nunes - 10416905  /  Victor Santos -  /  Igor Shirata -  /  Vinícius Melo - 10416945  /  Lucas  - 
+Renan Silva Nunes - 10416905  /  Victor Santos - 10418871  /  Igor Shirata - 10418106  /  Vinícius Melo - 10416945  /  Lucas Lucino - 
 ***
 
 # Empresa StarSuplementos
