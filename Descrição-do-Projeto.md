@@ -1,5 +1,5 @@
 ***
-**Participantes do Grupo:**
+# Participantes do Grupo:
 
 Renan Silva Nunes - 10416905  /  Victor Santos -  /  Igor Shirata -  /  Vinícius Melo - 10416945  /  Lucas  - 
 ***
