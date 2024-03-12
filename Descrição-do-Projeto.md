@@ -32,3 +32,5 @@ Renan Silva Nunes - 10416905  /  Victor Santos - 10418871  /  Igor Shirata - 104
 - Segurança: Deve garantir a segurança dos dados dos usuários, especialmente em transações financeiras, se houver.
 - Integração: Deve ser integrado ao sistema de gerenciamento de estoque da loja para garantir a precisão das informações.
 - Suporte: Deve fornecer suporte técnico eficaz para lidar com possíveis problemas e dúvidas dos usuários.
+
+![Caso de Uso](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/aeb93e7d-8cf9-46ed-97a5-1aee6021793b)
