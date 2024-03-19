@@ -4,9 +4,9 @@
 Renan Silva Nunes - 10416905  /  Victor Santos - 10418871  /  Igor Shirata - 10418106  /  Vinícius Melo - 10416945  /  Lucas Lucino - 10409498
 ***
 
-#TG1
+# TG1
 
-## Empresa StarSuplementos
+Empresa StarSuplementos
 
 **Problema ou oportunidade percebida:**
 
