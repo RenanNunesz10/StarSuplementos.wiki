@@ -35,12 +35,51 @@ Empresa StarSuplementos
 - Integração: Deve ser integrado ao sistema de gerenciamento de estoque da loja para garantir a precisão das informações.
 - Suporte: Deve fornecer suporte técnico eficaz para lidar com possíveis problemas e dúvidas dos usuários.
 
-![Caso de Uso](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/aeb93e7d-8cf9-46ed-97a5-1aee6021793b)
+**Casos de Uso de Negócio por Ator:**
 
+Cliente da Loja:
+- Navegar pelo catálogo
+- Adicionar Produto ao Carrinho
+- Realizar Compra
+
+**Descrição Resumida dos Casos de Uso:**
+
+- Navegar pelo catálogo:
+O cliente busca por um produto específico no aplicativo Bilufinder.
+
+- Adicionar Produto ao Carrinho:
+O cliente adiciona um produto desejado ao seu carrinho de compras.
+
+- Realizar Compra:
+O cliente finaliza a compra dos produtos adicionados ao carrinho, inserindo informações de pagamento e endereço de entrega.
+
+**Caso de Uso Crítico/Mais Importante: Realizar Compra**
+
+Ator Principal: Cliente da Loja de Suplementação
+
+Precondições: O cliente está logado no aplicativo Bilufinder e tem itens no carrinho de compras.
+
+**Fluxo Básico:**
+
+- O cliente navega até o carrinho de compras.
+- O cliente revisa os itens adicionados ao carrinho e faz ajustes, se necessário.
+- O cliente inicia o processo de checkout.
+- O sistema solicita as informações de entrega ao cliente.
+- O cliente insere o endereço de entrega.
+- O sistema solicita as informações de pagamento.
+- O cliente insere os detalhes do cartão de crédito ou seleciona outro método de pagamento.
+- O sistema processa o pagamento e confirma a compra.
+- O sistema exibe uma confirmação da compra ao cliente.
+
+Pós-condições: A compra é concluída e os produtos são preparados para entrega ao cliente.
+
+**Diagrama de Caso de Uso:**
+
+![Caso de Uso 2](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/bc1db9d4-7d22-42b7-9de0-2a99a59e782a)
 
 # TG2
 
-**Diagrama de Domínio**
+**Diagrama de Domínio:**
 
 ![Caso de Domínio](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/ec7e3e36-78b5-4b3e-86c1-ad0d9daed65a)
 
