@@ -44,20 +44,27 @@ Cliente da Loja:
 
 **Descrição Resumida dos Casos de Uso:**
 
-- Navegar pelo catálogo:
-O cliente busca por um produto específico no aplicativo Bilufinder.
+- Ator (Cliente): Inicia a busca por produtos no catálogo.
 
-- Adicionar Produto ao Carrinho:
-O cliente adiciona um produto desejado ao seu carrinho de compras.
+- Sistema: Realiza a busca no catálogo e retorna os resultados.
 
-- Realizar Compra:
-O cliente finaliza a compra dos produtos adicionados ao carrinho, inserindo informações de pagamento e endereço de entrega.
+- Ator (Cliente): Visualiza os produtos listados e seleciona um específico.
 
-**Caso de Uso Crítico/Mais Importante: Realizar Compra**
+- Ator (Cliente): Adiciona o produto selecionado ao carrinho de compras.
 
-Ator Principal: Cliente da Loja de Suplementação
+- Ator (Cliente): Acessa o carrinho de compras para revisar os itens selecionados.
 
-Precondições: O cliente está logado no aplicativo Bilufinder e tem itens no carrinho de compras.
+- Sistema: Atualiza o carrinho de compras para refletir os itens selecionados.
+
+- Ator (Cliente): Inicia o processo de checkout para finalizar a compra.
+
+- Sistema: Solicita informações necessárias para a conclusão da compra, como detalhes de entrega e pagamento.
+
+- Ator (Cliente): Fornece as informações solicitadas durante o processo de checkout.
+
+- Sistema: Processa o pagamento e confirma a compra.
+
+- Sistema: Apresenta uma confirmação da compra ao cliente, fornecendo detalhes do pedido e informações sobre a entrega.
 
 **Fluxo Básico:**
 
