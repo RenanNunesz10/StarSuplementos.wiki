@@ -75,13 +75,14 @@ Pós-condições: A compra é concluída e os produtos são preparados para entr
 
 **Diagrama de Caso de Uso:**
 
-![Caso de Uso 2](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/bc1db9d4-7d22-42b7-9de0-2a99a59e782a)
+
+![Caso de Uso 3](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/7c3f88ae-538e-423b-8cfc-f0cea1f4c6a8)
 
 # TG2
 
 **Diagrama de Domínio:**
 
-![Caso de Domínio](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/ec7e3e36-78b5-4b3e-86c1-ad0d9daed65a)
+![Caso de Domínio 1](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/7c1b5385-d38b-497f-8924-773e0c948b12)
 
 
 **Link de Acesso ao Wireframe no Figma:**
