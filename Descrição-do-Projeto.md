@@ -123,3 +123,31 @@ Esse padrão está relacionado à responsabilidade de criar novas instâncias de
 
 **- Controlador de Eventos (Event Controller):**
 Aqui, o Cliente é como o organizador de um evento, coordenando todas as atividades. Ele controla e responde a eventos, como iniciar uma busca por produtos ou iniciar o processo de checkout. É como se o Cliente estivesse no comando, tomando decisões com base nas ações do usuário.
+
+# TG5
+
+**Diagrama de Componentes:**
+
+![Captura de tela 2024-05-20 201436](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/80ebf08d-31d9-47fa-b093-9fdc4aa2f2fa)
+
+**DESCRIÇÃO DAS CONEXÕES ENTRE OS COMPONENTES:**
+
+**- BiluFinder <-> GerenciadorEstoque:**
+
+O BiluFinder precisa consultar e exibir informações sobre a disponibilidade de produtos em tempo real para os usuários. Isso inclui detalhes como quantidade em estoque, localização no corredor e prateleira, e atualizações de inventário.
+
+**- BiluFinder <-> GerenciadorPromoções:**
+
+Os usuários frequentemente procuram promoções e descontos antes de realizar compras. O BiluFinder precisa acessar e exibir as promoções atuais para os produtos disponíveis.
+
+**- BiluFinder <-> AutenticadorClientes:**
+
+A segurança e a personalização da experiência do usuário são essenciais. O BiluFinder precisa autenticar os clientes para acessar informações personalizadas, realizar compras e visualizar o histórico de pedidos.
+
+**- BiluFinder <-> GerenciamentoVenda:**
+
+Todo o processo de compra, desde a seleção de produtos até a finalização da venda, precisa ser gerenciado eficientemente. O BiluFinder deve iniciar e concluir vendas, integrando o carrinho de compras do usuário.
+
+**- GerenciamentoVenda <-> GerenciamentoPagamentos:**
+
+Após a finalização da compra, é necessário processar o pagamento do cliente. O GerenciamentoVenda depende do GerenciamentoPagamentos para validar e completar transações financeiras.
