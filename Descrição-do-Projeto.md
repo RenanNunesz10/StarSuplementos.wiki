@@ -105,24 +105,34 @@ _Em anexo estão prints do Wireframe._
 
 **Diagrama de Sequência:**
 
-![Captura de tela 2024-05-07 204455](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/7b4ed1ac-4f83-4899-bb2b-dd4eee2ce716)
+![Captura de tela 2024-05-26 132057](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/a1229136-558d-4e06-8b41-a6ccdd2dc6c0)
+
 
 **DESCRIÇÃO DOS PADRÕES GRASP UTILIZADOS:**
 
-**- Alta Coesão (High Cohesion):**
-Isso significa que cada classe tem um conjunto de responsabilidades relacionadas e bem definidas, como se cada uma tivesse uma "missão" específica. É como se cada classe soubesse exatamente o que deve fazer e se concentrasse nisso, sem se dispersar em diferentes tarefas.
+**Controlador:**
 
-**- Baixo Acoplamento (Low Coupling):**
-Isso se refere à forma como as classes interagem entre si. É como se elas trabalhassem juntas de forma cooperativa, mas cada uma mantendo sua independência. Elas se comunicam e colaboram, mas não estão fortemente ligadas umas às outras, o que facilita mudanças e manutenção.
+* Objeto: ControladorCompras
+* Responsabilidade: Coordena as requisições de "Finalizar Compra", agindo como intermediário entre a interface de usuário e as operações de sistema.
+* Motivo: Centraliza o controle das ações que envolvem transações complexas, reduzindo a dependência entre a UI e o modelo.
 
-**- Controlador (Controller):**
-Imagine o controlador como o maestro de uma orquestra. Ele coordena e dirige todas as partes para garantir que a música saia corretamente. Da mesma forma, o padrão Controlador faz com que uma classe, como o Cliente, assuma a responsabilidade de coordenar as interações entre outras classes, como iniciar a busca por produtos e conduzir o processo de checkout.
+**Especialista na Informação:**
 
-**- Criador (Creator):**
-Esse padrão está relacionado à responsabilidade de criar novas instâncias de objetos. É como se houvesse uma "fábrica" dentro de uma classe, responsável por produzir objetos quando necessário. No nosso caso, não há uma criação explícita de objetos no diagrama, mas se houvesse, o Cliente poderia assumir essa responsabilidade.
+* Objeto: Catálogo
+* Responsabilidade: Manter informações sobre os produtos e fornecer métodos para buscar e listar produtos.
+* Motivo: Encapsula os dados dos produtos e os comportamentos relacionados, sendo a fonte de informação mais competente para tratar consultas de produtos.
 
-**- Controlador de Eventos (Event Controller):**
-Aqui, o Cliente é como o organizador de um evento, coordenando todas as atividades. Ele controla e responde a eventos, como iniciar uma busca por produtos ou iniciar o processo de checkout. É como se o Cliente estivesse no comando, tomando decisões com base nas ações do usuário.
+**Criador:**
+
+* Objeto: Carrinho
+* Responsabilidade: Criar instâncias de CartItem quando um produto é adicionado ao carrinho.
+* Motivo: Carrinho contém e está diretamente relacionado a CartItem, fazendo dele o local lógico para criar esses objetos.
+
+**Acoplamento Baixo:**
+
+* Objeto: GerentePromoções
+* Responsabilidade: Gerenciar promoções atuais, aplicar descontos e verificar elegibilidade.
+* Motivo: Isola o gerenciamento de promoções do restante do sistema, facilitando manutenção e evitando efeitos colaterais em outras partes do sistema.
 
 # TG5
 
