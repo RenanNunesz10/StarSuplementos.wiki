@@ -161,3 +161,9 @@ Todo o processo de compra, desde a seleção de produtos até a finalização da
 **- GerenciamentoVenda <-> GerenciamentoPagamentos:**
 
 Após a finalização da compra, é necessário processar o pagamento do cliente. O GerenciamentoVenda depende do GerenciamentoPagamentos para validar e completar transações financeiras.
+
+# TG6
+
+**Diagrama de pacotes:**
+
+![Captura de tela 2024-05-28 212037](https://github.com/RenanNunesz10/StarSuplementos/assets/142848799/ac47f5c2-aeb8-47eb-96f9-b6a78b2b3c43)
